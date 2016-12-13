@@ -1,6 +1,7 @@
 *Instructions provided by @ManuelDeLeon - thanks!*
 
 **1)** Modify `package.json`
+
 **1.1)** Add the following to devDependencies:
 ```
     "http-server": "^0.9.0",
@@ -11,7 +12,7 @@
 - `karma-remap-istanbul` to generate the report.
 - `sourcemap-istanbul-instrumenter-loader` to show original TypeScript files, not the transpiled ones.
 
-  **1.2)** Add the scripts to show the code coverage (the report is generated when you run the tests).
+**1.2)** Add the scripts to show the code coverage (the report is generated when you run the tests).
 ```
   "scripts": {
     "test": "karma start ClientApp/test/karma.conf.js",
@@ -27,6 +28,7 @@ const context = require.context('../app', true, /\.ts$/);
 ```
 
 **3)** Modify `ClientApp/test/karma.conf.js` to generate the code coverage:
+
 **3.1)** Update webpack config to use `sourcemap-istanbul-instrumenter-loader`:
 ```
 var path = require('path');
@@ -38,7 +40,9 @@ webpackConfig.module.postLoaders = [{
     exclude: [/\.spec\.ts$/]
 }];
 ```
+
 **3.2)** Add the reporter and use our modified webpack config:
+
 ```
 webpack: webpackConfig,
 reporters: ['progress', 'karma-remap-istanbul'],
