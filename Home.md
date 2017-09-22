@@ -5,8 +5,9 @@ Welcome to the JavaScriptServices wiki!
 ### All templates
 
  * [Adding Docker support](DockerSupport)
+ * [Adding support for Internet Explorer 11 (or older versions of IE)](InternetExplorerSupport)
 
-### Angular 2 template
+### Angular template
 
  * [Adding code coverage measurements](Angular2SpaCodeCoverage)
 
